@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tortillas de la Mixteca</title>
+
+<style>
+    *{
+        margin:0;
+        padding:0;
+        box-sizing:border-box;
+        font-family: Arial, sans-serif;
+    }
+
+    body{
+        background:#fff8e7;
+        color:#4b2e1e;
+    }
+
+    header{
+        background:linear-gradient(90deg,#d35400,#f39c12);
+        color:white;
+        text-align:center;
+        padding:40px 20px;
+    }
+
+    header h1{
+        font-size:3rem;
+    }
+
+    header p{
+        margin-top:10px;
+        font-size:1.2rem;
+    }
+
+    nav{
+        background:#8b4513;
+        padding:15px;
+        text-align:center;
+    }
+
+    nav a{
+        color:white;
+        text-decoration:none;
+        margin:0 15px;
+        font-weight:bold;
+    }
+
+    section{
+        padding:50px 10%;
+    }
+
+    .historia{
+        text-align:center;
+    }
+
+    .historia h2{
+        margin-bottom:20px;
+        color:#d35400;
+    }
+
+    /* GALERIA */
+
+    .galeria h2{
+        text-align:center;
+        margin-bottom:30px;
+        color:#d35400;
+    }
+
+    .contenedor-galeria{
+        display:grid;
+        grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+        gap:20px;
+    }
+
+    .contenedor-galeria img{
+        width:100%;
+        height:250px;
+        object-fit:cover;
+        border-radius:15px;
+        transition:0.3s;
+        box-shadow:0 5px 15px rgba(0,0,0,0.2);
+    }
+
+    .contenedor-galeria img:hover{
+        transform:scale(1.05);
+    }
+
+    /* VIDEO */
+
+    .video{
+        text-align:center;
+    }
+
+    .video h2{
+        margin-bottom:20px;
+        color:#d35400;
+    }
+
+    .video iframe{
+        width:100%;
+        max-width:800px;
+        height:450px;
+        border:none;
+        border-radius:15px;
+        box-shadow:0 5px 15px rgba(0,0,0,0.3);
+    }
+
+    /* UBICACION */
+
+    .ubicacion{
+        text-align:center;
+    }
+
+    .ubicacion h2{
+        margin-bottom:20px;
+        color:#d35400;
+    }
+
+    .ubicacion iframe{
+        width:100%;
+        height:400px;
+        border:none;
+        border-radius:15px;
+    }
+
+    /* CONTACTO */
+
+    .contacto{
+        background:
+EBB733
+
+        border-radius:20px;
+        padding:40px;
+        text-align:center;
+    }
+
+    .contacto h2{
+        margin-bottom:20px;
+        color:#8b4513;
+    }
+
+    .contacto p{
+        font-size:1.1rem;
+        margin:10px 0;
+    }
+
+    footer{
+        background:#8b4513;
+        color:white;
+        text-align:center;
+        padding:20px;
+        margin-top:40px;
+    }
+
+    @media(max-width:768px){
+        header h1{
+            font-size:2rem;
+        }
+
+        .video iframe{
+            height:250px;
+        }
+    }
+</style>
+</head>
+<body>
+
+<header>
+    <h1>Tortillas de la Mixteca</h1>
+    <p>Sabor tradicional que une nuestras raíces</p>
+</header>
+
+<nav>
+    <a href="#historia">Historia</a>
+    <a href="#galeria">Galería</a>
+    <a href="#video">Video</a>
+    <a href="#ubicacion">Ubicación</a>
+    <a href="#contacto">Contacto</a>
+</nav>
+
+<section class="historia" id="historia">
+    <h2>Tradición Mixteca</h2>
+    <p>
+        Las tortillas de la Mixteca son elaboradas artesanalmente con maíz criollo,
+        conservando el sabor auténtico y las tradiciones ancestrales de nuestra región .
+    </p>
+</section>
+
+<section class="galeria" id="galeria">
+    <h2>Galería de Imágenes</h2>
+
+    <div class="contenedor-galeria">
+
+        <!-- CAMBIA LAS IMÁGENES AQUÍ -->
+
+        <img src="img/mano.jpeg" alt="Tortilla tradicionales">
+
+        <img src="img/maiz amarillo.jpeg" alt="Maíz Amarillo de la mixteca">
+
+        <img src="img/masa.jpeg" alt="masa de maiz amarrillo">
+
+        <img src"img/tortilla.jpeg" alt="Tortillas hechas a mano tlaxiaco">
+
+    </div>
+</section>
+
+<section class="video" id="video">
+    <h2>Video Tradicional</h2>
+
+    <!-- CAMBIA EL LINK DEL VIDEO -->
+
+     <video width="700" controls autoplay muted playsinline>
+    <source src="video-tortilla.mp4" type="video/mp4">
+        title="Video de tortillas"
+        allowfullscreen>
+    </video>
+
+</section>
+
+<section class="ubicacion" id="ubicacion">
+    <h2>Ubicación</h2>
+
+    <!-- CAMBIA EL MAPA -->
+
+    <iframe
+        <iframe   src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d30479.97168920768!2d-97.69790887590072!3d17.267406150337003!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x85c62ec1f70b7fdd%3A0x5bf555f747e65636!2s69800%20Tlaxiaco%2C%20Oax.!5e0!3m2!1ses!2smx!4v1780610978296!5m2!1ses!2smx" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+      
+        TLAXIACO,OAXACA
+    </iframe>
+
+</section>
+
+<section class="contacto" id="contacto">
+    <h2>Contacto</h2>
+
+    <!-- CAMBIA TUS DATOS -->
+
+    <p><strong>Teléfono:</strong> 953 556 7842</p>
+
+    <p><strong>Correo:</strong> yonitsantos99@gmail.com</p>
+
+    <p><strong>Facebook:</strong> Tortillas Tradicionales Mixteca</p>
+
+    <p><strong>Dirección:</strong> Heroica ciudad de Tlaxiaco, Oaxaca</p>
+</section>
+
+<footer>
+    <p>© 2026 Tortillas de la Mixteca | Tradición y sabor Yonit Santos Vasquez</p>
+</footer>
+
+</body>
+</html>
